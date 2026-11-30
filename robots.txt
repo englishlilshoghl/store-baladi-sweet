@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://englishlilshoghl.github.io/store-baladi-sweet/sitemap.xml
